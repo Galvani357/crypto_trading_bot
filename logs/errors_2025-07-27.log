@@ -1,0 +1,3 @@
+2025-07-27 18:14:14.191 | ERROR    | core.bot_engine:_load_module:254 | Failed to create module config_loader: attempted relative import beyond top-level package | {'name': 'core.bot_engine'}
+2025-07-27 18:14:14.193 | ERROR    | core.bot_engine:_load_and_start_modules:224 | Failed to load module config_loader: attempted relative import beyond top-level package | {'name': 'core.bot_engine'}
+2025-07-27 18:14:14.200 | ERROR    | core.bot_engine:start:186 | Failed to start bot: attempted relative import beyond top-level package | {'name': 'core.bot_engine'}

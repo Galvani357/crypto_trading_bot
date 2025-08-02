@@ -1,0 +1,207 @@
+2025-07-27 18:14:13.581 | INFO     | utils.logger:initialize:119 | Logging system initialized | {'extra': {'system': 'logger'}}
+2025-07-27 18:14:13.599 | INFO     | utils.logger:initialize:120 | Log level: INFO | {}
+2025-07-27 18:14:13.601 | INFO     | utils.logger:initialize:121 | Logs directory: logs | {}
+2025-07-27 18:14:13.647 | INFO     | __main__:main:42 | 🚀 Starting Crypto Trading Bot... | {'name': 'TradingBot'}
+2025-07-27 18:14:13.648 | INFO     | __main__:main:46 | 🤖 Initializing bot engine... | {'name': 'TradingBot'}
+2025-07-27 18:14:13.651 | INFO     | __main__:main:56 | ✅ Starting bot engine... | {'name': 'TradingBot'}
+2025-07-27 18:14:13.653 | INFO     | core.bot_engine:start:148 | 🚀 Starting Crypto Trading Bot... | {'name': 'core.bot_engine'}
+2025-07-27 18:14:13.654 | INFO     | core.bot_engine:_start_message_bus:193 | Starting message bus... | {'name': 'core.bot_engine'}
+2025-07-27 18:14:13.656 | INFO     | core.bot_engine:_load_and_start_modules:213 | Loading and starting modules... | {'name': 'core.bot_engine'}
+2025-07-27 18:14:13.656 | INFO     | core.bot_engine:_load_module:229 | Loading module: config_loader | {'name': 'core.bot_engine'}
+2025-07-27 18:14:14.191 | ERROR    | core.bot_engine:_load_module:254 | Failed to create module config_loader: attempted relative import beyond top-level package | {'name': 'core.bot_engine'}
+2025-07-27 18:14:14.193 | ERROR    | core.bot_engine:_load_and_start_modules:224 | Failed to load module config_loader: attempted relative import beyond top-level package | {'name': 'core.bot_engine'}
+2025-07-27 18:14:14.200 | ERROR    | core.bot_engine:start:186 | Failed to start bot: attempted relative import beyond top-level package | {'name': 'core.bot_engine'}
+2025-07-27 18:14:14.216 | INFO     | core.bot_engine:shutdown:508 | 🛑 GRACEFUL SHUTDOWN initiated... | {'name': 'core.bot_engine'}
+2025-07-27 18:14:23.707 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:24.176 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:24.490 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:24.728 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:24.913 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:25.103 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:25.271 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:25.769 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:25.802 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:25.835 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:25.865 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:25.897 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:25.932 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:25.962 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:25.997 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.027 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.057 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.091 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.122 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.154 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.187 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.219 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.250 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.284 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.317 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.347 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.382 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.412 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.443 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.476 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.508 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.539 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.573 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.603 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.636 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.670 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.701 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:26.865 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:27.045 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 18:14:44.292 | INFO     | core.bot_engine:shutdown:519 | ✅ Bot shutdown completed | {'name': 'core.bot_engine'}
+2025-07-27 18:14:44.302 | INFO     | __main__:main:71 | 👋 Bot shutdown complete | {'name': 'TradingBot'}
+2025-07-27 20:51:21.683 | INFO     | utils.logger:initialize:119 | Logging system initialized | {'extra': {'system': 'logger'}}
+2025-07-27 20:51:21.683 | INFO     | utils.logger:initialize:120 | Log level: INFO | {}
+2025-07-27 20:51:21.686 | INFO     | utils.logger:initialize:121 | Logs directory: logs | {}
+2025-07-27 20:51:21.691 | INFO     | __main__:main:42 | 🚀 Starting Crypto Trading Bot... | {'name': 'TradingBot'}
+2025-07-27 20:51:21.691 | INFO     | __main__:main:46 | 🤖 Initializing bot engine... | {'name': 'TradingBot'}
+2025-07-27 20:51:21.693 | INFO     | __main__:main:56 | ✅ Starting bot engine... | {'name': 'TradingBot'}
+2025-07-27 20:51:21.694 | INFO     | core.bot_engine:start:148 | 🚀 Starting Crypto Trading Bot... | {'name': 'core.bot_engine'}
+2025-07-27 20:51:21.695 | INFO     | core.bot_engine:_start_message_bus:193 | Starting message bus... | {'name': 'core.bot_engine'}
+2025-07-27 20:51:21.696 | INFO     | core.bot_engine:_load_and_start_modules:213 | Loading and starting modules... | {'name': 'core.bot_engine'}
+2025-07-27 20:51:21.697 | INFO     | core.bot_engine:_load_module:229 | Loading module: config_loader | {'name': 'core.bot_engine'}
+2025-07-27 20:51:21.787 | INFO     | core.bot_engine:_load_module:251 | Module config_loader loaded successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:51:21.788 | INFO     | core.bot_engine:_start_module:266 | Starting module: config_loader | {'name': 'core.bot_engine'}
+2025-07-27 20:51:21.791 | INFO     | core.config_loader:start:93 | Starting configuration loader... | {'name': 'core.config_loader'}
+2025-07-27 20:51:21.851 | INFO     | core.config_loader:_load_all_configurations:129 | All configurations loaded successfully | {'name': 'core.config_loader'}
+2025-07-27 20:51:21.884 | INFO     | core.config_loader:_start_file_watching:345 | File watching started with watchdog. | {'name': 'core.config_loader'}
+2025-07-27 20:51:21.885 | INFO     | core.config_loader:start:103 | Configuration loader started successfully | {'name': 'core.config_loader'}
+2025-07-27 20:51:21.962 | INFO     | core.bot_engine:_start_module:279 | Module config_loader started successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:51:22.477 | INFO     | core.bot_engine:_load_module:229 | Loading module: data_collector | {'name': 'core.bot_engine'}
+2025-07-27 20:51:25.955 | INFO     | core.bot_engine:_load_module:251 | Module data_collector loaded successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:51:25.956 | INFO     | core.bot_engine:_start_module:266 | Starting module: data_collector | {'name': 'core.bot_engine'}
+2025-07-27 20:51:25.959 | INFO     | data_collection.realtime_data_collector:start:180 | Starting realtime data collector... | {'name': 'data_collection.realtime_data_collector'}
+2025-07-27 20:51:25.962 | INFO     | data_collection.realtime_data_collector:start:193 | Realtime data collector started successfully | {'name': 'data_collection.realtime_data_collector'}
+2025-07-27 20:51:25.963 | INFO     | core.bot_engine:_start_module:279 | Module data_collector started successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:51:26.478 | INFO     | core.bot_engine:_load_module:229 | Loading module: strategy_manager | {'name': 'core.bot_engine'}
+2025-07-27 20:51:26.527 | INFO     | core.bot_engine:_load_module:251 | Module strategy_manager loaded successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:51:26.528 | INFO     | core.bot_engine:_start_module:266 | Starting module: strategy_manager | {'name': 'core.bot_engine'}
+2025-07-27 20:51:26.531 | INFO     | core.strategy_manager:start:187 | Starting strategy manager... | {'name': 'core.strategy_manager'}
+2025-07-27 20:51:26.533 | INFO     | core.strategy_manager:start:203 | Strategy manager started with 0 strategies | {'name': 'core.strategy_manager'}
+2025-07-27 20:51:26.535 | INFO     | core.bot_engine:_start_module:279 | Module strategy_manager started successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:51:27.051 | INFO     | core.bot_engine:_load_module:229 | Loading module: risk_manager | {'name': 'core.bot_engine'}
+2025-07-27 20:51:27.114 | INFO     | core.bot_engine:_load_module:251 | Module risk_manager loaded successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:51:27.117 | INFO     | core.bot_engine:_start_module:266 | Starting module: risk_manager | {'name': 'core.bot_engine'}
+2025-07-27 20:51:27.120 | INFO     | risk_management.risk_manager:start:131 | Starting risk manager... | {'name': 'risk_management.risk_manager'}
+2025-07-27 20:51:27.122 | INFO     | risk_management.risk_manager:start:144 | Risk manager started successfully | {'name': 'risk_management.risk_manager'}
+2025-07-27 20:51:27.123 | INFO     | core.bot_engine:_start_module:279 | Module risk_manager started successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:51:27.636 | INFO     | core.bot_engine:_load_module:229 | Loading module: order_executor | {'name': 'core.bot_engine'}
+2025-07-27 20:51:27.734 | INFO     | core.bot_engine:_load_module:251 | Module order_executor loaded successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:51:27.735 | INFO     | core.bot_engine:_start_module:266 | Starting module: order_executor | {'name': 'core.bot_engine'}
+2025-07-27 20:51:27.738 | INFO     | order_execution.order_executor:start:172 | Starting order executor... | {'name': 'order_execution.order_executor'}
+2025-07-27 20:51:27.740 | INFO     | order_execution.order_executor:_initialize_exchanges:230 | Paper trading mode: skipping real exchange binance | {'name': 'order_execution.order_executor'}
+2025-07-27 20:51:27.741 | INFO     | order_execution.order_executor:_initialize_exchanges:230 | Paper trading mode: skipping real exchange coinbase | {'name': 'order_execution.order_executor'}
+2025-07-27 20:51:27.743 | INFO     | order_execution.order_executor:_initialize_exchanges:230 | Paper trading mode: skipping real exchange bitget | {'name': 'order_execution.order_executor'}
+2025-07-27 20:51:27.745 | INFO     | order_execution.order_executor:start:185 | Order executor started successfully | {'name': 'order_execution.order_executor'}
+2025-07-27 20:51:27.746 | INFO     | core.bot_engine:_start_module:279 | Module order_executor started successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:51:28.255 | INFO     | core.bot_engine:_load_module:229 | Loading module: dashboard | {'name': 'core.bot_engine'}
+2025-07-27 20:51:28.287 | INFO     | core.bot_engine:_load_module:251 | Module dashboard loaded successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:51:28.288 | INFO     | core.bot_engine:_start_module:266 | Starting module: dashboard | {'name': 'core.bot_engine'}
+2025-07-27 20:51:28.291 | INFO     | dashboard.dashboard:start:56 | Starting dashboard... | {'name': 'dashboard.dashboard'}
+2025-07-27 20:51:28.293 | INFO     | dashboard.dashboard:start:63 | Dashboard started - monitoring interface available (simplified version without web UI) | {'name': 'dashboard.dashboard'}
+2025-07-27 20:51:28.295 | INFO     | core.bot_engine:_start_module:279 | Module dashboard started successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:51:28.809 | INFO     | core.bot_engine:_start_monitoring:303 | Starting system monitoring... | {'name': 'core.bot_engine'}
+2025-07-27 20:51:28.810 | INFO     | core.bot_engine:_start_main_loop:309 | Starting main loop... | {'name': 'core.bot_engine'}
+2025-07-27 20:51:28.814 | INFO     | core.bot_engine:start:182 | ✅ Bot started successfully! | {'name': 'core.bot_engine'}
+2025-07-27 20:51:28.819 | INFO     | core.bot_engine:_main_loop:315 | Main loop started | {'name': 'core.bot_engine'}
+2025-07-27 20:51:56.175 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 20:51:56.176 | INFO     | core.bot_engine:shutdown:508 | 🛑 GRACEFUL SHUTDOWN initiated... | {'name': 'core.bot_engine'}
+2025-07-27 20:51:56.177 | INFO     | dashboard.dashboard:stop:77 | Stopping dashboard... | {'name': 'dashboard.dashboard'}
+2025-07-27 20:51:56.178 | INFO     | dashboard.dashboard:stop:90 | Dashboard stopped | {'name': 'dashboard.dashboard'}
+2025-07-27 20:51:56.180 | INFO     | core.bot_engine:_stop_all_modules:598 | Module dashboard stopped | {'name': 'core.bot_engine'}
+2025-07-27 20:51:56.184 | INFO     | order_execution.order_executor:stop:196 | Stopping order executor... | {'name': 'order_execution.order_executor'}
+2025-07-27 20:51:56.185 | INFO     | order_execution.order_executor:stop:217 | Order executor stopped | {'name': 'order_execution.order_executor'}
+2025-07-27 20:51:56.187 | INFO     | core.bot_engine:_stop_all_modules:598 | Module order_executor stopped | {'name': 'core.bot_engine'}
+2025-07-27 20:51:56.188 | INFO     | risk_management.risk_manager:stop:155 | Stopping risk manager... | {'name': 'risk_management.risk_manager'}
+2025-07-27 20:51:56.190 | INFO     | risk_management.risk_manager:stop:162 | Risk manager stopped | {'name': 'risk_management.risk_manager'}
+2025-07-27 20:51:56.191 | INFO     | core.bot_engine:_stop_all_modules:598 | Module risk_manager stopped | {'name': 'core.bot_engine'}
+2025-07-27 20:51:56.192 | INFO     | core.strategy_manager:stop:215 | Stopping strategy manager... | {'name': 'core.strategy_manager'}
+2025-07-27 20:51:56.193 | INFO     | core.strategy_manager:stop:227 | Strategy manager stopped | {'name': 'core.strategy_manager'}
+2025-07-27 20:51:56.194 | INFO     | core.bot_engine:_stop_all_modules:598 | Module strategy_manager stopped | {'name': 'core.bot_engine'}
+2025-07-27 20:51:56.202 | INFO     | data_collection.realtime_data_collector:stop:205 | Stopping realtime data collector... | {'name': 'data_collection.realtime_data_collector'}
+2025-07-27 20:51:56.203 | INFO     | data_collection.realtime_data_collector:stop:222 | Realtime data collector stopped | {'name': 'data_collection.realtime_data_collector'}
+2025-07-27 20:51:56.205 | INFO     | core.bot_engine:_stop_all_modules:598 | Module data_collector stopped | {'name': 'core.bot_engine'}
+2025-07-27 20:51:56.206 | INFO     | core.config_loader:stop:111 | Stopping configuration loader... | {'name': 'core.config_loader'}
+2025-07-27 20:51:56.207 | INFO     | core.bot_engine:_stop_all_modules:598 | Module config_loader stopped | {'name': 'core.bot_engine'}
+2025-07-27 20:51:56.209 | INFO     | core.bot_engine:shutdown:519 | ✅ Bot shutdown completed | {'name': 'core.bot_engine'}
+2025-07-27 20:51:56.880 | INFO     | __main__:main:71 | 👋 Bot shutdown complete | {'name': 'TradingBot'}
+2025-07-27 20:53:23.058 | INFO     | utils.logger:initialize:119 | Logging system initialized | {'extra': {'system': 'logger'}}
+2025-07-27 20:53:23.059 | INFO     | utils.logger:initialize:120 | Log level: INFO | {}
+2025-07-27 20:53:23.062 | INFO     | utils.logger:initialize:121 | Logs directory: logs | {}
+2025-07-27 20:53:23.068 | INFO     | __main__:main:42 | 🚀 Starting Crypto Trading Bot... | {'name': 'TradingBot'}
+2025-07-27 20:53:23.070 | INFO     | __main__:main:46 | 🤖 Initializing bot engine... | {'name': 'TradingBot'}
+2025-07-27 20:53:23.072 | INFO     | __main__:main:56 | ✅ Starting bot engine... | {'name': 'TradingBot'}
+2025-07-27 20:53:23.073 | INFO     | core.bot_engine:start:148 | 🚀 Starting Crypto Trading Bot... | {'name': 'core.bot_engine'}
+2025-07-27 20:53:23.075 | INFO     | core.bot_engine:_start_message_bus:193 | Starting message bus... | {'name': 'core.bot_engine'}
+2025-07-27 20:53:23.079 | INFO     | core.bot_engine:_load_and_start_modules:213 | Loading and starting modules... | {'name': 'core.bot_engine'}
+2025-07-27 20:53:23.082 | INFO     | core.bot_engine:_load_module:229 | Loading module: config_loader | {'name': 'core.bot_engine'}
+2025-07-27 20:53:23.159 | INFO     | core.bot_engine:_load_module:251 | Module config_loader loaded successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:53:23.160 | INFO     | core.bot_engine:_start_module:266 | Starting module: config_loader | {'name': 'core.bot_engine'}
+2025-07-27 20:53:23.163 | INFO     | core.config_loader:start:93 | Starting configuration loader... | {'name': 'core.config_loader'}
+2025-07-27 20:53:23.228 | INFO     | core.config_loader:_load_all_configurations:129 | All configurations loaded successfully | {'name': 'core.config_loader'}
+2025-07-27 20:53:23.273 | INFO     | core.config_loader:_start_file_watching:345 | File watching started with watchdog. | {'name': 'core.config_loader'}
+2025-07-27 20:53:23.274 | INFO     | core.config_loader:start:103 | Configuration loader started successfully | {'name': 'core.config_loader'}
+2025-07-27 20:53:23.278 | INFO     | core.bot_engine:_start_module:279 | Module config_loader started successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:53:23.822 | INFO     | core.bot_engine:_load_module:229 | Loading module: data_collector | {'name': 'core.bot_engine'}
+2025-07-27 20:53:27.384 | INFO     | core.bot_engine:_load_module:251 | Module data_collector loaded successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:53:27.385 | INFO     | core.bot_engine:_start_module:266 | Starting module: data_collector | {'name': 'core.bot_engine'}
+2025-07-27 20:53:27.388 | INFO     | data_collection.realtime_data_collector:start:180 | Starting realtime data collector... | {'name': 'data_collection.realtime_data_collector'}
+2025-07-27 20:53:27.390 | INFO     | data_collection.realtime_data_collector:start:193 | Realtime data collector started successfully | {'name': 'data_collection.realtime_data_collector'}
+2025-07-27 20:53:27.391 | INFO     | core.bot_engine:_start_module:279 | Module data_collector started successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:53:27.905 | INFO     | core.bot_engine:_load_module:229 | Loading module: strategy_manager | {'name': 'core.bot_engine'}
+2025-07-27 20:53:27.911 | INFO     | core.bot_engine:_load_module:251 | Module strategy_manager loaded successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:53:27.912 | INFO     | core.bot_engine:_start_module:266 | Starting module: strategy_manager | {'name': 'core.bot_engine'}
+2025-07-27 20:53:27.913 | INFO     | core.strategy_manager:start:187 | Starting strategy manager... | {'name': 'core.strategy_manager'}
+2025-07-27 20:53:27.915 | INFO     | core.strategy_manager:start:203 | Strategy manager started with 0 strategies | {'name': 'core.strategy_manager'}
+2025-07-27 20:53:27.916 | INFO     | core.bot_engine:_start_module:279 | Module strategy_manager started successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:53:28.440 | INFO     | core.bot_engine:_load_module:229 | Loading module: risk_manager | {'name': 'core.bot_engine'}
+2025-07-27 20:53:28.449 | INFO     | core.bot_engine:_load_module:251 | Module risk_manager loaded successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:53:28.450 | INFO     | core.bot_engine:_start_module:266 | Starting module: risk_manager | {'name': 'core.bot_engine'}
+2025-07-27 20:53:28.451 | INFO     | risk_management.risk_manager:start:131 | Starting risk manager... | {'name': 'risk_management.risk_manager'}
+2025-07-27 20:53:28.453 | INFO     | risk_management.risk_manager:start:144 | Risk manager started successfully | {'name': 'risk_management.risk_manager'}
+2025-07-27 20:53:28.454 | INFO     | core.bot_engine:_start_module:279 | Module risk_manager started successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:53:28.963 | INFO     | core.bot_engine:_load_module:229 | Loading module: order_executor | {'name': 'core.bot_engine'}
+2025-07-27 20:53:28.984 | INFO     | core.bot_engine:_load_module:251 | Module order_executor loaded successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:53:28.985 | INFO     | core.bot_engine:_start_module:266 | Starting module: order_executor | {'name': 'core.bot_engine'}
+2025-07-27 20:53:28.987 | INFO     | order_execution.order_executor:start:172 | Starting order executor... | {'name': 'order_execution.order_executor'}
+2025-07-27 20:53:28.988 | INFO     | order_execution.order_executor:_initialize_exchanges:230 | Paper trading mode: skipping real exchange binance | {'name': 'order_execution.order_executor'}
+2025-07-27 20:53:28.989 | INFO     | order_execution.order_executor:_initialize_exchanges:230 | Paper trading mode: skipping real exchange coinbase | {'name': 'order_execution.order_executor'}
+2025-07-27 20:53:28.990 | INFO     | order_execution.order_executor:_initialize_exchanges:230 | Paper trading mode: skipping real exchange bitget | {'name': 'order_execution.order_executor'}
+2025-07-27 20:53:28.992 | INFO     | order_execution.order_executor:start:185 | Order executor started successfully | {'name': 'order_execution.order_executor'}
+2025-07-27 20:53:28.993 | INFO     | core.bot_engine:_start_module:279 | Module order_executor started successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:53:29.484 | INFO     | core.bot_engine:_load_module:229 | Loading module: dashboard | {'name': 'core.bot_engine'}
+2025-07-27 20:53:29.490 | INFO     | core.bot_engine:_load_module:251 | Module dashboard loaded successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:53:29.491 | INFO     | core.bot_engine:_start_module:266 | Starting module: dashboard | {'name': 'core.bot_engine'}
+2025-07-27 20:53:29.492 | INFO     | dashboard.dashboard:start:56 | Starting dashboard... | {'name': 'dashboard.dashboard'}
+2025-07-27 20:53:29.493 | INFO     | dashboard.dashboard:start:63 | Dashboard started - monitoring interface available (simplified version without web UI) | {'name': 'dashboard.dashboard'}
+2025-07-27 20:53:29.495 | INFO     | core.bot_engine:_start_module:279 | Module dashboard started successfully | {'name': 'core.bot_engine'}
+2025-07-27 20:53:30.018 | INFO     | core.bot_engine:_start_monitoring:303 | Starting system monitoring... | {'name': 'core.bot_engine'}
+2025-07-27 20:53:30.019 | INFO     | core.bot_engine:_start_main_loop:309 | Starting main loop... | {'name': 'core.bot_engine'}
+2025-07-27 20:53:30.023 | INFO     | core.bot_engine:start:182 | ✅ Bot started successfully! | {'name': 'core.bot_engine'}
+2025-07-27 20:53:30.030 | INFO     | core.bot_engine:_main_loop:315 | Main loop started | {'name': 'core.bot_engine'}
+2025-07-27 20:55:50.111 | INFO     | dashboard.dashboard:_log_system_summary:150 | System Status - CPU: 49.6%, Memory: 6933MB, Positions: 0, Symbols: 0 | {'name': 'dashboard.dashboard'}
+2025-07-27 20:56:40.243 | INFO     | dashboard.dashboard:_log_system_summary:150 | System Status - CPU: 42.9%, Memory: 6773MB, Positions: 0, Symbols: 0 | {'name': 'dashboard.dashboard'}
+2025-07-27 20:57:30.402 | INFO     | dashboard.dashboard:_log_system_summary:150 | System Status - CPU: 49.3%, Memory: 6838MB, Positions: 0, Symbols: 0 | {'name': 'dashboard.dashboard'}
+2025-07-27 21:05:02.273 | WARNING  | __main__:signal_handler:27 | Received signal 2, initiating graceful shutdown... | {'name': 'TradingBot'}
+2025-07-27 21:05:02.328 | INFO     | core.bot_engine:shutdown:508 | 🛑 GRACEFUL SHUTDOWN initiated... | {'name': 'core.bot_engine'}
+2025-07-27 21:05:02.330 | INFO     | dashboard.dashboard:stop:77 | Stopping dashboard... | {'name': 'dashboard.dashboard'}
+2025-07-27 21:05:02.340 | INFO     | __main__:main:71 | 👋 Bot shutdown complete | {'name': 'TradingBot'}
+2025-07-27 21:05:02.342 | INFO     | dashboard.dashboard:stop:90 | Dashboard stopped | {'name': 'dashboard.dashboard'}
+2025-07-27 21:05:02.344 | INFO     | core.bot_engine:_stop_all_modules:598 | Module dashboard stopped | {'name': 'core.bot_engine'}
+2025-07-27 21:05:02.346 | INFO     | order_execution.order_executor:stop:196 | Stopping order executor... | {'name': 'order_execution.order_executor'}
+2025-07-27 21:05:02.353 | INFO     | order_execution.order_executor:stop:217 | Order executor stopped | {'name': 'order_execution.order_executor'}
+2025-07-27 21:05:02.359 | INFO     | core.bot_engine:_stop_all_modules:598 | Module order_executor stopped | {'name': 'core.bot_engine'}
+2025-07-27 21:05:02.362 | INFO     | risk_management.risk_manager:stop:155 | Stopping risk manager... | {'name': 'risk_management.risk_manager'}
+2025-07-27 21:05:02.369 | INFO     | risk_management.risk_manager:stop:162 | Risk manager stopped | {'name': 'risk_management.risk_manager'}
+2025-07-27 21:05:02.374 | INFO     | core.bot_engine:_stop_all_modules:598 | Module risk_manager stopped | {'name': 'core.bot_engine'}
+2025-07-27 21:05:02.377 | INFO     | core.strategy_manager:stop:215 | Stopping strategy manager... | {'name': 'core.strategy_manager'}
+2025-07-27 21:05:02.378 | INFO     | core.strategy_manager:stop:227 | Strategy manager stopped | {'name': 'core.strategy_manager'}
+2025-07-27 21:05:02.379 | INFO     | core.bot_engine:_stop_all_modules:598 | Module strategy_manager stopped | {'name': 'core.bot_engine'}
+2025-07-27 21:05:02.380 | INFO     | data_collection.realtime_data_collector:stop:205 | Stopping realtime data collector... | {'name': 'data_collection.realtime_data_collector'}
+2025-07-27 21:05:02.384 | INFO     | data_collection.realtime_data_collector:stop:222 | Realtime data collector stopped | {'name': 'data_collection.realtime_data_collector'}
+2025-07-27 21:05:02.388 | INFO     | core.bot_engine:_stop_all_modules:598 | Module data_collector stopped | {'name': 'core.bot_engine'}
+2025-07-27 21:05:02.389 | INFO     | core.config_loader:stop:111 | Stopping configuration loader... | {'name': 'core.config_loader'}
+2025-07-27 21:05:02.390 | INFO     | core.bot_engine:_stop_all_modules:598 | Module config_loader stopped | {'name': 'core.bot_engine'}
